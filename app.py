@@ -1,5 +1,5 @@
 """
-Supply Chain Performance Dashboard
+GreenSupply Electronics Dashboard Dashboard
 Rebuilt in Streamlit from the Power BI report PBA_PROJECT (data: Principles_of_BA.xlsx).
 
 Pages (tabs): KPIs | Warehouses | Deliveries | Margin breakdown
@@ -73,7 +73,7 @@ base = df[
 ]
 data = base[base["Year"].isin(years)]
 
-st.title("📦 Supply Chain Performance")
+st.title("📦 GreenSupply Electronics Dashboard")
 
 if data.empty:
     st.warning("No orders match these filters. Try clearing one of them.")
